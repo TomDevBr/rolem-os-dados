@@ -12,8 +12,10 @@ export default function DiceResult({ className }: DiceResultProps) {
   return (
     <div className={className} aria-live="polite">
       <div className="text-white/90 text-sm">{label}</div>
-      <div className="text-6xl font-bold text-white drop-shadow-lg">
-        {typeof lastRoll === "number" ? lastRoll : "-"}
+      <div className="grid place-items-center w-[200px] h-[200px]">
+        <div className="text-6xl font-bold text-white drop-shadow-lg">
+          {typeof lastRoll === "number" ? lastRoll : "-"}
+        </div>
       </div>
     </div>
   )

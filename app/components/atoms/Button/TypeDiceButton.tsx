@@ -16,7 +16,7 @@ export default function TypeDiceButton({ diceType, className, onClick, ...props 
       variant="typeDice"
       size="lg"
       className={cn(
-        active && "bg-[var(--red)] border-[var(--red-dark)] text-white",
+        active && "bg-(--red) border-(--red-dark) text-white",
         className
       )}
       aria-label={`Tipo de dado ${diceType}`}

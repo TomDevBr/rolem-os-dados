@@ -9,9 +9,15 @@ type ButtonDefaultProps = {
 } & React.ComponentProps<typeof Button>
 
 export default function ButtonDefault({ text, className, ...props }: ButtonDefaultProps) {
-  const { roll } = useDice()
+  const { roll, selectedType } = useDice()
   return (
-    <Button size={"lg"} className={className} onClick={(e) => { roll(); props.onClick?.(e) }} {...props}>
+    <Button
+      size={"lg"}
+      className={className}
+      disabled={!selectedType}
+      onClick={(e) => { roll(); props.onClick?.(e) }}
+      {...props}
+    >
       {text}
     </Button>
   )
